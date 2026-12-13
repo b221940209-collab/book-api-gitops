@@ -7,4 +7,4 @@ resources:
 images:
   - name: book-api
     newName: b221940209/book-api
-    newTag: "e908cd9"
+    newTag: "45c44fa"
